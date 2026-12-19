@@ -1,5 +1,5 @@
 {
- "synced": 1797638740,
+ "synced": 1797709129,
  "cats": [
   {
    "id": "STBN-A-1",
@@ -698,53 +698,6 @@
     "assets/cats/1cba94a92da831b9-t.webp",
     "assets/cats/10b54a906c15e6b0-t.webp",
     "assets/cats/672fbc93baf3f727-t.webp"
-   ]
-  },
-  {
-   "id": "STBN-A-29",
-   "name": "Fern",
-   "sex": "Female",
-   "birthday": 1780113600,
-   "intake": 1796080303,
-   "ageGroup": "Adult Cat",
-   "breed": "Domestic Shorthair",
-   "color": "Grey",
-   "attributes": [
-    "Good with Cats",
-    "Good with Dogs"
-   ],
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/0be314a78fdc91dcf57f6f0fe6dd3073/77b43b4bd40c5f85d52439c1cbe93af1.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/ebfde383f49ae9f2db0468712a023eb2/71d2631173115a525430dcbf6c480801.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/097ecef24a9acd067ef3a2b987327937/aad61a70cfeeed3513fe3f3f23999ab1.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/2a98f456849b126127961da4d526418d/b93ca2f2231ac0521cbd44f62441bc9f.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/05db670a4a8fdc060f292194b5c007fd/1545250ce4f8b08db669178b0249b3c9.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/f85ae56fd808d381c743210fa1693330/cacddeb12f62b82889b6cd9596e34e10.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/a76877e207b31e07a256af63e8e25796/8db70645cfd646f5daa5cf64b939d087.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/9dc33e4a11189b4c1d030de85ce65334/df2dedbe0178875a6b45f877747e4998.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/fb98abd6a48026d494d3a96f7d9f5fa2/ffe1f5cd2d7b794d45a6551a96c92451.jpeg",
-    "https://new-s3.shelterluv.com/profile-pictures/89efc6293fbfe17dcb2adc35e2ab5a4e/c2677fef9aa12dd82e0c1cc8be4705e6.jpeg"
-   ],
-   "bio": [
-    "Fern can't wait to meet you! She is an incredibly sweet and affectionate girl who loves to play with toys, humans, and other cats! She is about 6 months old (as of December '26) and has been spayed. She loves spending time looking out the windows at the bird feeder and environment outside, as well as rolling around playing with her foster  \"sibling\" (our 5 year old torti cat). She also is very comfortable around our dog (60lb hound dog), paying her no mind and hanging out next to her on the couch. Fern also enjoys curling up on peoples laps for extended naps and snuggles while watching TV. She would be a wonderful addition to a home with other cats and dogs, but also would shine as an only child to soak up all the love herself! She has a unique coat pattern and lightly golden coloration to her which make her even more adorable!"
-   ],
-   "fee": "$175.00",
-   "applyUrl": "https://new.shelterluv.com/matchme/adopt/STBN-A-29",
-   "cards": [
-    "assets/cats/6e82bfd8f075167e-c.webp",
-    "assets/cats/4e01e0455a35dbbf-c.webp"
-   ],
-   "thumbs": [
-    "assets/cats/6e82bfd8f075167e-t.webp",
-    "assets/cats/4e01e0455a35dbbf-t.webp",
-    "assets/cats/4ac8394aef085288-t.webp",
-    "assets/cats/b63b6b68bdca4d6f-t.webp",
-    "assets/cats/339d3728a5ed4e24-t.webp",
-    "assets/cats/4b67f8122771e1af-t.webp",
-    "assets/cats/cb3a4148d51ae89c-t.webp",
-    "assets/cats/f4387d93928eedb8-t.webp",
-    "assets/cats/9db45ac7f85bd36b-t.webp",
-    "assets/cats/4f2963736e040cbe-t.webp"
    ]
   }
  ]
