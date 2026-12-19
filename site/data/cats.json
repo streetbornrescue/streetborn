@@ -1,5 +1,5 @@
 {
- "synced": 1797710954,
+ "synced": 1797713024,
  "cats": [
   {
    "id": "STBN-A-1",
@@ -611,45 +611,6 @@
     "assets/cats/8ddbe4d176d343fc-t.webp",
     "assets/cats/63ecda0ac40c8d7d-t.webp",
     "assets/cats/e7d0c6dd0c0416e7-t.webp"
-   ]
-  },
-  {
-   "id": "STBN-A-28",
-   "name": "Birthday",
-   "sex": "Female",
-   "birthday": 1778904000,
-   "intake": 1794863920,
-   "ageGroup": "Adult Cat",
-   "breed": "Domestic Shorthair",
-   "color": "Black",
-   "attributes": [],
-   "photos": [
-    "https://new-s3.shelterluv.com/profile-pictures/30060e1e46f00b0dbe19922651f0bc4e/30077a8d0f8cffb43541648c48cf8872.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/7883f19bc4f969c17f281aabf9701eac/65817770e1f0e5964055ff82ebf5dd61.JPG",
-    "https://new-s3.shelterluv.com/profile-pictures/3a1308533240b2a220ec8b90d7d1e283/5f7e456e318eccbf22df2054630fb51a.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/18924df474a9870fb6e89ac6dfb9192a/9b50a905748ad814462ca4c5d9888136.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/ca173e727db6a4d1657d28a0c7485954/949104179fb1f5a40fbda5cbfbf9e9d7.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/384e2e1ccebfea3ad125ba5b6c1c7bb9/d0c8a7b4e40617c09cf5f7cf512562a1.jpg",
-    "https://new-s3.shelterluv.com/profile-pictures/9192b81b23eb6e928ba525b4091a8e44/ba6d81a59d7b8b592b9e91e9aafebdcb.jpg"
-   ],
-   "bio": [
-    "Meet Birthday! Birthday is a sweet and playful girl around 6 months old. She was found emerging from a garden bed on national black cat day, and stuck around! Birthday\u2019s confidence has led her to jumping 5 feet in the air, discovering some interesting nooks and crannies, and befriending one of her foster siblings (the other one is just a hater). She loves to play, watch birds and squirrels out a window, and roll around adorably on a bed when she\u2019s relaxing.",
-    "Birthday is fully vaccinated, spayed, FELV/FIV negative, and microchipped. She would likely do best with a friend to tumble around with."
-   ],
-   "fee": "$175.00",
-   "applyUrl": "https://new.shelterluv.com/matchme/adopt/STBN-A-28",
-   "cards": [
-    "assets/cats/247bc17791849175-c.webp",
-    "assets/cats/74472cc26626ae17-c.webp"
-   ],
-   "thumbs": [
-    "assets/cats/247bc17791849175-t.webp",
-    "assets/cats/74472cc26626ae17-t.webp",
-    "assets/cats/67cc9840e3cd0902-t.webp",
-    "assets/cats/0d02ad1f234cb956-t.webp",
-    "assets/cats/1cba94a92da831b9-t.webp",
-    "assets/cats/10b54a906c15e6b0-t.webp",
-    "assets/cats/672fbc93baf3f727-t.webp"
    ]
   }
  ]
