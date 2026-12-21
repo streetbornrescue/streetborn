@@ -1,5 +1,5 @@
 {
- "synced": 1797270220,
+ "synced": 1797853852,
  "products": [
   {
    "id": 15513622446365,
@@ -420,7 +420,7 @@
       "S"
      ],
      "price": 30.0,
-     "available": false,
+     "available": true,
      "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-black-front-6aecfe2ca90d6.jpg?v=1793916469"
     },
     {
