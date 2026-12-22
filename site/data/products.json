@@ -1,6 +1,183 @@
 {
- "synced": 1797853852,
+ "synced": 1797982847,
  "products": [
+  {
+   "id": 15665921229085,
+   "handle": "angels-have-ear-tips-boxy-tee",
+   "title": "Angels Have Ear Tips Boxy Tee",
+   "url": "https://shop.streetborn.org/products/angels-have-ear-tips-boxy-tee",
+   "blurb": [
+    "This tee features Gilly, a former street cat who was diagnosed with cancer in December of 2026. 100% of the proceeds of this tee go towards Gilly's medical bills.",
+    "Bring a modern streetwear feel to your everyday rotation with this boxy t-shirt. The wide body, dropped shoulders, and roomy sleeves create a relaxed silhouette that works effortlessly with casual and urban looks.",
+    "\u00b7 100% cotton",
+    "\u00b7 Fabric weight: 5.3 oz./yd.\u00b2 (180 g/m\u00b2)",
+    "\u00b7 Square, relaxed silhouette with a wide cut",
+    "\u00b7 Dropped shoulders and wide sleeves",
+    "\u00b7 Ribbed crew neck",
+    "\u00b7 Double-needle topstitched hems",
+    "\u00b7 Blank product sourced from MexicoSize guide",
+    "LENGTH (inches)CHEST (inches)SLEEVE LENGTH (inches)S2532-357 \u00beM25 \u00bd36-398 \u00bcL2640-428 \u00beXL26 \u00bd43-459 \u00bc2XL2746-489 \u00be"
+   ],
+   "details": [],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-back-6b2afd861df9f.png?v=1797979536"
+   ],
+   "variants": [
+    {
+     "id": 68569151045917,
+     "options": [
+      "S"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536"
+    },
+    {
+     "id": 68569151078685,
+     "options": [
+      "M"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536"
+    },
+    {
+     "id": 68569151111453,
+     "options": [
+      "L"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536"
+    },
+    {
+     "id": 68569151144221,
+     "options": [
+      "XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536"
+    },
+    {
+     "id": 68569151176989,
+     "options": [
+      "2XL"
+     ],
+     "price": 30.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/boxy-fit-tee-white-front-6b2afd861c6b8.png?v=1797979536"
+    }
+   ]
+  },
+  {
+   "id": 15665919623453,
+   "handle": "angels-have-ear-tips-long-sleeve-tee",
+   "title": "Angels Have Ear Tips Long-sleeve Tee",
+   "url": "https://shop.streetborn.org/products/angels-have-ear-tips-long-sleeve-tee",
+   "blurb": [
+    "This tee features Gilly, a former street cat who was diagnosed with cancer in December of 2026. 100% of the proceeds of this tee go towards Gilly's medical bills.",
+    "This heavyweight long-sleeve tee combines premium comfort with lasting durability. Made from soft-washed combed ring-spun cotton, it features an ultra-soft feel, a classic fit, and a tightly knit surface that delivers crisp, vibrant prints for everyday wear and custom designs.",
+    "LENGTH (inches)CHEST (inches)S28 \u00bd38-41M29 \u00bd42-45L30 \u00bd46-49XL31 \u00bd50-522XL32 \u00bd53-553XL33 \u00bd56-59"
+   ],
+   "details": [
+    "100% combed ring-spun cotton",
+    "Charcoal Heather and Carbon Grey: 60% cotton, 40% polyester",
+    "Fabric weight: 6.5 oz./yd.\u00b2 (220 g/m\u00b2)",
+    "Soft-washed fabric with an ultra-soft hand-feel",
+    "Side-seamed construction",
+    "Tightly knit fabric for superior printability",
+    "7/8\" 1\u00d71 ribbed collar with Lycra\u00ae for enhanced durability",
+    "Single-needle edge stitching",
+    "Tear-away labelSize guide"
+   ],
+   "options": [
+    {
+     "name": "Size",
+     "values": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "3XL"
+     ]
+    }
+   ],
+   "images": [
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462",
+    "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-back-6b2afd2fd33a9.jpg?v=1797979462"
+   ],
+   "variants": [
+    {
+     "id": 68569147801885,
+     "options": [
+      "S"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    },
+    {
+     "id": 68569147834653,
+     "options": [
+      "M"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    },
+    {
+     "id": 68569147867421,
+     "options": [
+      "L"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    },
+    {
+     "id": 68569147900189,
+     "options": [
+      "XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    },
+    {
+     "id": 68569147932957,
+     "options": [
+      "2XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    },
+    {
+     "id": 68569147965725,
+     "options": [
+      "3XL"
+     ],
+     "price": 35.0,
+     "available": true,
+     "image": "https://cdn.shopify.com/s/files/1/1018/2541/3405/files/mens-heavyweight-long-sleeve-t-shirt-white-front-6b2afd2fd2c14.jpg?v=1797979462"
+    }
+   ]
+  },
   {
    "id": 15513622446365,
    "handle": "streetborn-fence-tee",
